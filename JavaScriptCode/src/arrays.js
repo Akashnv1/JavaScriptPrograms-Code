@@ -60,6 +60,7 @@ console.log(pro);
 
 let pr = Array.from('12345');
 console.log(pr);
+let ss= Array.from('I am from sahpau');
 
 
 
