@@ -72,3 +72,5 @@ console.log(salary);
 
 console.log(pi);//Cannot access 'pi' before initialization
 const pi = 3.14;
+console.log(akash)
+let akash=1000;
